@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+*.local
+project.private.config.json
+.vscode/
+.idea/
+喵王别眨眼-开发资料/检查/*
+!喵王别眨眼-开发资料/检查/策略模拟.txt

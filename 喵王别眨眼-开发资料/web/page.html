@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>喵王别眨眼 · 守住猫咪海港</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#096d9b">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="__FAVICON__">
+<style>
+*{box-sizing:border-box;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+html,body{position:fixed;inset:0;width:100%;height:100%;margin:0;overflow:hidden;touch-action:none;overscroll-behavior:none;background:#0c4a72}
+body{display:grid;place-items:center;font:15px/1.55 "PingFang SC","Microsoft Yahei",sans-serif}
+#back{position:fixed;inset:-5px;background-size:100% 100%;background-position:50% 50%;filter:blur(2.8px) saturate(.87);pointer-events:none}
+#shade{position:fixed;inset:0;background:radial-gradient(ellipse farthest-side at 50% 35%,rgba(4,56,104,.13),rgba(4,32,61,.37))}
+@media(max-aspect-ratio:3/2){#back{background-size:cover}}
+@media(max-aspect-ratio:61/100){#back,#shade{display:none}}
+#screen{display:block;position:relative;touch-action:none;outline:0;cursor:pointer;box-shadow:0 0 82px #021e43ac,0 0 0 1px #b5fdff42}
+#safe{position:fixed;visibility:hidden;pointer-events:none;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(orientation:landscape) and (max-height:550px){#safe{padding:0}}
+</style>
+</head>
+<body>
+<div id="back"></div><div id="shade"></div>
+<canvas id="screen" tabindex="0" role="application" aria-label="喵王别眨眼。点下方的渔猫、弓手猫或炮手猫，轮流开工召唤锦鲤。按数字一、二、三切换岗位，空格暂停。"></canvas>
+<i id="safe"></i>
+<noscript>请打开浏览器的 JavaScript 功能来游玩。</noscript>
+<script>
+'use strict';
+(() => {
+  const media=__MEDIA__;
+  const definitions=__DEFINITIONS__,cache=Object.create(null);
+  function require(name){
+    name=name.replace(/^\.\//,'');
+    if(!cache[name]) {
+      const module={exports:{}};
+      cache[name]=module;
+      definitions[name](module,require);
+    }
+    return cache[name].exports;
+  }
+  __PLAYER__
+})();
+</script>
+</body>
+</html>

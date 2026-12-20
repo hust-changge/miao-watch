@@ -1,0 +1,27 @@
+{
+  "name": "miaowatch-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "喵王别眨眼 · 离线构建和测试工具，不参与微信打包",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "pages": "node tools/pages.cjs",
+    "test:pages": "node tests/pages.cjs",
+    "art": "node tools/art.cjs && node tools/promo.cjs",
+    "sound": "node tools/sound.cjs",
+    "movie": "node tools/movie.cjs",
+    "test": "node tests/rules.cjs && node tests/journey.cjs && node tests/wechat.cjs && node tests/lan.cjs",
+    "test:browser": "node tests/browser.cjs && node tests/preview.cjs",
+    "balance": "node tests/balance.cjs",
+    "screens": "node tests/pictures.cjs",
+    "pack:game": "node tools/package.cjs"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "1.2.7",
+    "@napi-rs/canvas": "0.1.100",
+    "jsqr": "1.4.0",
+    "jszip": "3.10.1",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

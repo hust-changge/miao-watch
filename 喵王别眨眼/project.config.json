@@ -1,0 +1,20 @@
+{
+  "description": "喵王别眨眼 · 单指调度，守住猫咪海港",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "MiaoWatch",
+  "libVersion": "latest",
+  "simulatorType": "wechat",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "nodeModules": false,
+    "compileHotReLoad": false,
+    "uploadWithSourceMap": false
+  },
+  "packOptions": { "ignore": [], "include": [] },
+  "condition": {}
+}
